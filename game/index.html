@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kickoff! — Pocket Soccer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="wrap">
+  <header>
+    <h1>⚽ KICKOFF! <span>Pocket Soccer</span></h1>
+    <div id="scoreboard">
+      <div class="team home"><span class="dot blue"></span>BLUE FC</div>
+      <div id="score">0 &ndash; 0</div>
+      <div class="team away"><span class="dot red"></span>RED UTD</div>
+      <div id="clock">02:00</div>
+    </div>
+  </header>
+
+  <div id="stage">
+    <canvas id="game" width="960" height="600"></canvas>
+
+    <div id="menu" class="overlay">
+      <h2>KICKOFF!</h2>
+      <p class="tag">A fast, original arcade soccer match.<br>Two minutes. One ball. Bragging rights.</p>
+      <div class="difficulty">
+        <button class="diff" data-diff="easy">EASY</button>
+        <button class="diff selected" data-diff="normal">NORMAL</button>
+        <button class="diff" data-diff="hard">HARD</button>
+      </div>
+      <button id="startBtn" class="big">▶ &nbsp;KICK OFF</button>
+      <div class="controls">
+        <p><b>Move</b> — WASD / Arrow keys &nbsp;·&nbsp; <b>Click</b> — run to that spot</p>
+        <p><b>SPACE</b> — shoot (aim with mouse) &nbsp;·&nbsp; <b>X</b> — pass</p>
+        <p><b>P</b> — pause &nbsp;·&nbsp; <b>R</b> — restart &nbsp;·&nbsp; <b>M</b> — sound on/off</p>
+      </div>
+      <p class="fine">You are BLUE, attacking right. Beat RED UTD before the clock runs out.</p>
+    </div>
+
+    <div id="goalBanner" class="overlay hidden"><h2>GOAL!!!</h2><p id="goalText"></p></div>
+
+    <div id="pauseMenu" class="overlay hidden">
+      <h2>PAUSED</h2>
+      <button id="resumeBtn" class="big">▶ &nbsp;RESUME</button>
+      <button id="restartBtn2" class="big ghost">↻ &nbsp;RESTART MATCH</button>
+    </div>
+
+    <div id="fulltime" class="overlay hidden">
+      <h2 id="ftTitle">FULL TIME</h2>
+      <p id="ftScore" class="ft-score">0 – 0</p>
+      <p id="ftVerdict"></p>
+      <div id="ftStats"></div>
+      <button id="againBtn" class="big">↻ &nbsp;PLAY AGAIN</button>
+    </div>
+  </div>
+
+  <footer>
+    <span>🖱️ Click the pitch to send your player there</span>
+    <span id="hint">First to the most goals in 2:00 wins.</span>
+    <span>🔊 M toggles sound</span>
+  </footer>
+</div>
+<script src="game.js"></script>
+</body>
+</html>
