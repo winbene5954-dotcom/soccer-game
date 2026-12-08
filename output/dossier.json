@@ -1,0 +1,62 @@
+{
+  "game": "KICKOFF! Pocket Soccer",
+  "bounty": "Make the best soccer game",
+  "bounty_url": "https://make.fun/bounty/best-soccer-game-20261207-1600",
+  "reward_usd": 100,
+  "match_length_seconds": 120,
+  "teams": [
+    "BLUE FC (you)",
+    "RED UTD (AI)"
+  ],
+  "controls": {
+    "move": "WASD / arrow keys",
+    "mouse": "click the pitch to run there; aim shots with the mouse",
+    "shoot": "SPACE",
+    "pass": "X",
+    "pause": "P",
+    "restart": "R",
+    "sound": "M"
+  },
+  "difficulty_levels": [
+    "easy",
+    "normal",
+    "hard"
+  ],
+  "features": [
+    "5v5 with goalkeepers, defenders and attackers",
+    "AI opponent: chasing, support runs, shooting, goalkeeper tracking",
+    "Dribbling, passing, shooting, tackles and loose-ball contests",
+    "Scoreboard, match clock, goal celebration with confetti, half-time-free 2:00 match",
+    "Full-time result screen with shots and possession stats, instant restart",
+    "Synthesised WebAudio sounds (kick, pass, goal, whistle) — no audio files",
+    "Fully offline: every file the game loads lives under game/"
+  ],
+  "known_gaps": [
+    "vendor/makefun-game.ts from the kit is NOT included: the make.fun kit was not obtained.",
+    "Agent transcripts are not bundled; the build was done in this workspace session.",
+    "Throw-ins/corners are simplified to arcade wall bounces to keep play flowing."
+  ],
+  "files": {
+    "main.ts": 4312,
+    "README.md": 4078,
+    "LICENSE": 1064,
+    "game/index.html": 2436,
+    "game/style.css": 3617,
+    "game/game.js": 21104,
+    "screenshots/1-menu.png": 147279,
+    "screenshots/2-gameplay.png": 115181,
+    "screenshots/3-goal.png": 139317,
+    "screenshots/4-fulltime.png": 139770
+  },
+  "screenshots": [
+    "1-menu.png",
+    "2-gameplay.png",
+    "3-goal.png",
+    "4-fulltime.png"
+  ],
+  "checks_passed": [
+    "all required files present and non-empty",
+    "no external URLs in game files",
+    "required UI elements present"
+  ]
+}
